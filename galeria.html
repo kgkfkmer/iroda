@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galéria - Világjáró Utazási Iroda</title>
+    <link rel="stylesheet" href="stilus.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>Világjáró Utazási Iroda</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Főoldal</a></li>
+                    <li class="nav-item"><a href="rolunk.html" class="nav-link">Rólunk</a></li>
+                    <li class="nav-item"><a href="uticelok.html" class="nav-link">Úti célok</a></li>
+                    <li class="nav-item"><a href="szolgaltatasok.html" class="nav-link">Szolgáltatásaink</a></li>
+                    <li class="nav-item"><a href="galeria.html" class="nav-link active">Galéria</a></li>
+                    <li class="nav-item"><a href="kapcsolat.html" class="nav-link">Kapcsolat</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    
+    <section class="intro">
+        <div class="container">
+            <h1>Galéria</h1>
+            <p>Tekintse meg ügyfeleink legszebb fotóit világszerte. Ezek a képek bizonyítják, hogy álmaink utazásai valóra válhatnak!</p>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Összes</button>
+                <button class="filter-btn" data-filter="europe">Európa</button>
+                <button class="filter-btn" data-filter="asia">Ázsia</button>
+                <button class="filter-btn" data-filter="america">Amerika</button>
+                <button class="filter-btn" data-filter="beach">Tengerpart</button>
+                <button class="filter-btn" data-filter="city">Város</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="europe city">
+                    <img src="kepek/col.jpg" alt="Róma, Kolosszeum">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Róma, Olaszország</h3>
+                            <p>Kolosszeum</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="asia beach">
+                    <img src="kepek/tenger.jpg" alt="Bali, tengerpart">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Bali, Indonézia</h3>
+                            <p>Paradicsomi tengerpart</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="europe city">
+                    <img src="kepek/paris.jpg" alt="Párizs, Eiffel-torony">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Párizs, Franciaország</h3>
+                            <p>Eiffel-torony</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="america city">
+                    <img src="kepek/newyk.jpg" alt="New York">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>New York, USA</h3>
+                            <p>Times Square</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="europe beach">
+                    <img src="kepek/grorog.jpg" alt="Görög szigetek">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Görög szigetek</h3>
+                            <p>Szantorini</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="asia city">
+                    <img src="kepek/tokio.jpg" alt="Tokió">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Tokió, Japán</h3>
+                            <p>Shibuya kereszteződés</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="europe">
+                    <img src="kepek/svajc.jpg" alt="Svájci Alpok">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Svájci Alpok</h3>
+                            <p>Hegyi tájkép</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="america">
+                    <img src="kepek/macsipics.jpg" alt="Machu Picchu">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Machu Picchu, Peru</h3>
+                            <p>Inka romok</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="asia">
+                    <img src="kepek/thaitemple.jpg" alt="Thaiföldi templom">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Thaiföld</h3>
+                            <p>Bangkok templom</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="europe city">
+                    <img src="kepek/praga.jpg" alt="Prága">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Prága, Csehország</h3>
+                            <p>Óváros</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="beach">
+                    <img src="kepek/maldive.jpg" alt="Maldív-szigetek">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Maldív-szigetek</h3>
+                            <p>Kristálytiszta víz</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="america">
+                    <img src="kepek/rio.jpg" alt="Rio de Janeiro">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h3>Rio de Janeiro, Brazília</h3>
+                            <p>Karnevál</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonials">
+                <h2>Ügyfeleink véleménye</h2>
+                <div class="testimonial-slider">
+                    <div class="testimonial">
+                        <p>"A Világjáró Utazási Iroda fantasztikus nászutat szervezett számunkra Görögországba. Minden apró részletre odafigyeltek, és az egész utazás tökéletes volt!"</p>
+                        <div class="testimonial-author">
+                            <strong>Kovács Anna és Péter</strong>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <p>"A Bali utunk minden elvárásunkat felülmúlta. Köszönjük a profi szervezést és a gondoskodást, amit az egész út során kaptunk tőletek."</p>
+                        <div class="testimonial-author">
+                            <strong>Nagy Eszter</strong>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Családi nyaralásunkra Olaszországba a Világjáróval készültünk, és nem csalódtunk. A gyerekek imádták, mi pedig pihentünk egy jót. Mindenkinek ajánlom!"</p>
+                        <div class="testimonial-author">
+                            <strong>Szabó család</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Világjáró Utazási Iroda</h3>
+                    <p>Álmokat valósítunk meg 2008 óta</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Kapcsolat</h3>
+                    <p>+36 1 234 5678</p>
+                    <p>robipeti@gmail.com</p>
+                    <p>Mateszalka</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Kövess minket</h3>
+                    <div class="social-icons">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                
+            </div>
+        </div>
+    </footer>
+
+    <script src="html.js"></script>
+    <script>
+       
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                   
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    galleryItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category').includes(filterValue)) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
